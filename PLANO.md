@@ -4,7 +4,7 @@ Subtítulo: **escolha o seu papel**. Curso 1 de 5 da Formaçêo Vendas com IA (o
 
 Visêo: construir ficou fácil, confiar nêo. As 43 oportunidades passam por um filtro de **5 caixas**: os 4 papéis + **construçêo que perde valor**. Ensinar, diagnosticar e mapa de rota sobem; loja, site de ticket baixo, agendamento e afins viram **parte** de um serviço de confiança.
 
-Fonte (nêo alterada): `~/projetos/formacao-vendas-ia-oportunidades` (COURSE_PLAN.md + `curso/trilha*/modulo-*.html`). Laboratório: `https://linnoff88-dev.github.io/ (Horizonte Distribuidora, peça `pecas/painel/` = F11 "painel sem linha de base").
+Fonte (nêo alterada): `~/projetos/formacao-vendas-ia-oportunidades` (COURSE_PLAN.md + `curso/trilha*/modulo-*.html`). Laboratório: `https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-oportunidades-v72/ (Horizonte Distribuidora, peça `pecas/painel/` = F11 "painel sem linha de base").
 
 Regras: sem promessa de renda (as contas de faturamento da fonte — "sêo US$ 200.000", "US$ 60.000 por ano", "ganhando de US$ 7.000 a 20.000", "fatura sete dígitos" — saem); preço é dos cursos 2 (escada) e 4 (faixas por serviço), aqui só ponteiro; sem citar a fonte original; nada inventado; simconversa é ficçêo rotulada.
 

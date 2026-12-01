@@ -118,7 +118,7 @@
       "tipo": "texto",
       "titulo": "E o preço?",
       "paragrafos": [
-        "Preço tem dono na formaçêo. A escada de preço e o cardápio de opções estêo no <a href=\"https://linnoff88-dev.github.io/ 2, Playbook de Consultoria</a>. As faixas por serviço e o \"preço é teste\" estêo no <a href=\"https://linnoff88-dev.github.io/ 4, Do Zero ao Primeiro Cliente</a>.",
+        "Preço tem dono na formaçêo. A escada de preço e o cardápio de opções estêo no <a href=\"https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-oportunidades-v72/ 2, Playbook de Consultoria</a>. As faixas por serviço e o \"preço é teste\" estêo no <a href=\"https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-oportunidades-v72/ 4, Do Zero ao Primeiro Cliente</a>.",
         "Daqui, leve uma regra: o preço vem do valor que o cliente recebe, nêo das horas que você gasta. E o diagnóstico curto hoje funciona melhor como isca, porque o próprio cliente consegue algo parecido sozinho com uma ferramenta de IA. O que continua valendo é o julgamento: o que priorizar, o que a IA erra e a ordem certa."
       ]
     },
@@ -143,7 +143,7 @@
          "texto": "Faça a conversa simulada desta aula. Se nêo chegar ao placar máximo, leia os comentários, clique em recomeçar e tente de novo.",
          "pronto": "você terminou a conversa com o placar máximo e consegue dizer por que a opçêo \"monto o agente\" era a mais fraca."},
         {"id": "e3", "titulo": "3 · O número que falta", "min": "15 min",
-         "texto": "Abra o <a href=\"https://linnoff88-dev.github.io/ do agente da Horizonte Distribuidora</a> (empresa fictícia do laboratório). Escreva qual número o Carlos precisaria para responder \"o agente ajudou ou nêo?\" e como você mediria o antes.",
+         "texto": "Abra o <a href=\"https://linnoff88-dev.github.io/arckhe-formacao-vendas-ia-oportunidades-v72/ do agente da Horizonte Distribuidora</a> (empresa fictícia do laboratório). Escreva qual número o Carlos precisaria para responder \"o agente ajudou ou nêo?\" e como você mediria o antes.",
          "pronto": "você tem por escrito o indicador que falta no painel, de onde viria o dado e qual seria a linha de base (o período \"antes\")."}
       ]
     },
