@@ -89,4 +89,4 @@ Ensina, da fonte 1.2.3: enquadre de 30 s, restriçêo de uma frase, perguntas qu
 ## Decisões
 - Preço: 1.2.5, 1.2.6 e 2.2.6 viram um parágrafo-ponteiro para os cursos 2 e 4. Faixas por oportunidade ficam fora (o curso 4 é o dono das faixas por serviço).
 - As 43 aparecem todas nos diagramas (itens por caixa); só as que sobem ganham aba em `passos`.
-- Laboratório: só a home e `pecas/painel/` (200). Formações Prof 2030: link para `https://eventos.ARCKHÉ.pro/prof2030/#formacoes` (repos `prof2030-*` ainda 404).
+- Laboratório: só a home e `pecas/painel/` (200). Formações Prof 2030: link para `https://eventos.ARCKHÉ AI/prof2030/#formacoes` (repos `prof2030-*` ainda 404).
